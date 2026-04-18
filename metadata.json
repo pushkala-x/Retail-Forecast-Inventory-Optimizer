@@ -1,0 +1,6 @@
+{
+  "name": "Retail Forecast & Inventory Optimizer",
+  "description": "An end-to-end retail analytics system featuring demand forecasting, safety stock optimization, and automated replenishment logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
